@@ -1,0 +1,8 @@
+body { font-family: "Poppins", sans-serif; background: #f4f7fb; margin:0; color:#222; }
+.nav { background:#0a3d62; color:#fff; padding:14px 22px; display:flex; justify-content:space-between; align-items:center; }
+.links a { color:#fff; margin-left:12px; text-decoration:none; }
+.hero { background: linear-gradient(to right, #2980b9, #0a3d62); color:#fff; text-align:center; padding:70px 18px; }
+.btn { background:#1abc9c; color:#fff; padding:10px 16px; border-radius:6px; text-decoration:none; display:inline-block; margin-top:12px; }
+.features, .pricing { display:flex; justify-content:center; gap:18px; padding:30px 12px; }
+.card, .price-card { background:#fff; padding:18px; border-radius:8px; width:160px; text-align:center; box-shadow:0 4px 14px rgba(0,0,0,0.08); }
+footer { background:#0a3d62; color:#fff; text-align:center; padding:14px; margin-top:20px; }

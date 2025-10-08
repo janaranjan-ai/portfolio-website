@@ -1,0 +1,24 @@
+body {
+  font-family: "Poppins", sans-serif;
+  background: #2980b9;
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+.todo-container {
+  background: #0a3d62;
+  padding: 26px;
+  border-radius: 12px;
+  width: 320px;
+  text-align: center;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+}
+.input-row { display:flex; gap:8px; justify-content:center; margin-bottom:12px; }
+input { width: 68%; padding:8px; border-radius:6px; border:none; }
+button { padding:8px 12px; border-radius:6px; border:none; background:#1abc9c; color:#fff; cursor:pointer; }
+ul { list-style:none; padding-left:0; margin-top:8px; text-align:left; }
+li { background:#1e3799; padding:8px 10px; border-radius:6px; margin-top:6px; cursor:pointer; }
+.hint { font-size:13px; color:#dbeef7; margin-top:10px; }
+a { color:#fff; text-decoration:none; display:inline-block; margin-top:12px; }

@@ -1,0 +1,160 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: #f4f7fb;
+  color: #333;
+  line-height: 1.6;
+}
+
+nav {
+  background: #0a3d62;
+  color: #fff;
+  padding: 18px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav h1{ font-size: 20px; }
+
+.nav-links {
+  display: flex;
+  gap: 18px;
+  list-style: none;
+}
+
+.nav-links a {
+  color: #fff;
+  text-decoration: none;
+  transition: 0.25s;
+}
+
+.nav-links a:hover {
+  color: #1abc9c;
+}
+
+.hero {
+  background: linear-gradient(to right, #0a3d62, #2980b9);
+  color: #fff;
+  text-align: center;
+  padding: 90px 20px;
+}
+
+.hero h2 { font-size: 36px; margin-bottom: 8px; }
+.hero h3 { font-size: 20px; font-weight: 500; color: #bfeaf2; margin-bottom: 12px; }
+
+.hero span {
+  color: #1abc9c;
+}
+
+.btn {
+  display: inline-block;
+  background: #1abc9c;
+  color: #fff;
+  padding: 10px 18px;
+  border-radius: 6px;
+  text-decoration: none;
+  margin-top: 18px;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #16a085;
+}
+
+
+section {
+  padding: 48px 20px;
+  text-align: center;
+}
+
+.about p {
+  max-width: 760px;
+  margin: 12px auto;
+}
+
+
+.skills-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 18px;
+}
+
+.skill {
+  background: #fff;
+  padding: 12px 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.08);
+}
+
+
+.project-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 18px;
+  margin-top: 18px;
+}
+
+.project-card {
+  background: #fff;
+  padding: 18px;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.08);
+  text-align: left;
+}
+
+.project-card h3 { margin-bottom: 8px; }
+.project-card a { color: #2980b9; text-decoration: none; }
+
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 520px;
+  margin: 12px auto;
+}
+
+input, textarea {
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #dbe9f7;
+}
+
+button {
+  background: #1abc9c;
+  color: #fff;
+  border: none;
+  padding: 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #16a085;
+}
+
+.form-message { color: #1abc9c; margin-top: 8px; }
+
+
+footer {
+  background: #0a3d62;
+  color: #fff;
+  padding: 16px;
+  text-align: center;
+}
+
+
+@media (max-width: 700px) {
+  nav { padding: 14px; }
+  .hero { padding: 70px 12px; }
+  .nav-links { display: none; }
+}
